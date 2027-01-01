@@ -2,7 +2,7 @@
  
 A personal, single-page birthday website made as a surprise gift. Visitors are greeted by a 3D gift box. Each click makes the box bigger and shake, and on the third click it bursts into confetti and the page scrolls down to reveal a scrapbook-style birthday page with a sliding photo film strip, polaroids, a handwritten message and background music.
  
-**Live site:** https://mbali-coder504.github.io/Happy-Birthday/
+**Live site:** [https://mbali-coder504.github.io/Birthday-Website/]
 **Made by:** Mbali Dladla
 **For:** Pheello Modise
 **Date:** 7 December 2026
