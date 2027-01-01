@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Mochachos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Italiana&family=Pinyon+Script&family=Reenie+Beanie&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div class="player">
+  <button id="pp" aria-label="Play music" aria-pressed="false">&#9654;</button>
+  <span class="ptitle">Coming Up Roses - Harry Styles</span>
+  <input type="range" id="vol" min="0" max="1" step="0.05" value="0.6" aria-label="Volume">
+</div>
+<audio id="song" src="assets/Harry Styles - Coming Up.mp3" loop preload="auto"></audio>
+
+<section class="gate" id="gate">
+  <h1>You’ve got a gift</h1>
+  <button id="gift" aria-label="Open the gift"><img id="giftimg" alt="" src="images/Happy Birthday (1)-Photoroom.png" draggable="false"></button>
+  <p id="hint">Tap the box to open it</p>
+  <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+</section>
+
+<main id="site">
+ <div class="wrap">
+
+   <header class="hero">
+    <img class="hero-img" src="images/Joyful Night on the Field.png" alt="Pheello laughing on a field at night">
+    <h1 class="hb">Happy Birthday</h1>
+    <img class="cam cam-hero" src="images/image-Photoroom (2).png" alt="" onerror="this.remove()">
+  </header>
+
+  <section class="strip" id="strip" aria-label="Photo slideshow">
+    <div class="track" id="track"></div>
+  </section>
+
+  <section class="paper">
+    <img class="cam cam-tl" src="images/image-Photoroom (2).png" alt="" onerror="this.remove()">
+    <img class="flora fl-l" src="images/flowers-left.png" alt="" onerror="this.remove()">
+    <img class="flora fl-r" src="images/flowers-right.png" alt="" onerror="this.remove()">
+    <h2 class="name">Pheello <br> Manana Modise</h2>
+    <div class="collage">
+      <img class="flora fl-b" src="images/flowers-left.png" alt="" onerror="this.remove()">
+      <img class="flora fl-r" src="images/flowers-right.png" alt="" onerror="this.remove()">
+      <figure class="pol pol-1"><div class="ph"><img src="images/Picture(14).jpeg" alt="Pheello smiling"></div></figure>
+      <figure class="pol pol-2"><div class="ph"><img src="images/Picture(8).jpeg" alt="Pheello with a birthday cake"></div></figure>
+      <figure class="pol pol-3"><div class="ph"><img src="images/Picture(13).jpeg" alt="Pheello outdoors"></div></figure>
+      <img class="cake" src="images/image-Photoroom (1).png" alt="" onerror="this.remove()">
+      <img class="cam cam-br" src="images/image-Photoroom (2).png" alt="" onerror="this.remove()">
+    </div>
+  </section>
+
+  <section class="reel">
+    <div class="reel-body">
+      <figure class="reel-photo"><img src="images/Picture(6).jpeg" alt="Pheello standing by a fountain at night"></figure>
+      <p class="note">Happy Birthday, cuz. You have been the best thing that has happened to me. Love you.</p>
+    </div>
+    <div class="holes" aria-hidden="true"></div>
+  </section>
+
+  <footer class="foot">
+    <button id="again">Open the gift again</button>
+    <p>Enjoy your birthday - Mbali Dladla | 2026/12/07</p>
+  </footer>
+
+ </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
