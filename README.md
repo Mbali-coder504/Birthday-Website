@@ -3,8 +3,11 @@
 A personal, single-page birthday website made as a surprise gift. Visitors are greeted by a 3D gift box. Each click makes the box bigger and shake, and on the third click it bursts into confetti and the page scrolls down to reveal a scrapbook-style birthday page with a sliding photo film strip, polaroids, a handwritten message and background music.
  
 **Live site:** [https://mbali-coder504.github.io/Birthday-Website/]
+
 **Made by:** Mbali Dladla
+
 **For:** Pheello Modise
+
 **Date:** 7 December 2026
  
 ---
@@ -48,7 +51,7 @@ The birthday page itself follows a design originally made in Canva: black-and-wh
  
 ## How the experience works
  
-1. **Gift page:** a closed gift box and the hint *"Tap the box to open it"*. Three dots show progress.
+1. **Gift page:** a closed gift box and the hint *"Tap to open the box"*. Three dots show progress.
 2. **Click 1 and 2:** the box shakes and scales up (about 1.4× then 1.85×) with a small confetti puff. The hint text changes. The music also starts on the first click, because browsers only allow audio after a user interaction.
 3. **Click 3:** the box grows once more, pops and fades, and the confetti explodes.
 4. **Reveal:** about 1.4 seconds later the birthday page is shown and the page scrolls down to it automatically. Page scrolling is unlocked.
@@ -72,12 +75,15 @@ The site is plain HTML, CSS and JavaScript.
  
 ```
 Happy-Birthday/
-├── index.html          # The whole site: HTML, CSS and JavaScript
-├── images/             # All photos and graphics
-│   ├── ...             # Hero photo, slideshow photos, polaroids, film-strip image,
-│   │                   # cameras, flowers, cake doodle
-│   └── song.mp3        # Background music (or wherever your file is stored)
-└── README.md           # This file
+|-- index.html          # HTML file
+|-- script.js           # JavaScript file
+|-- styles.css          # CSS file
+|-- images/             # All photos and graphics
+│   |-- ...             # Hero photo, slideshow photos, polaroid's, film-strip image,
+│   |                   # cameras, flowers, cake doodle
+|-- assets/
+|   |-- Harry Styles - Coming Up.mp3        # Background music 
+|-- README.md           # This file
 ```
  
 > The exact file names inside `images/` may differ from the list above. Whatever names you use, the paths in `index.html` must match them exactly, including capital letters.
@@ -88,7 +94,7 @@ No installation is needed.
  
 1. Download or clone the repository:
    ```bash
-   git clone https://github.com/Mbali-coder504/Happy-Birthday.git
+   git clone https://mbali-coder504.github.io/Birthday-Website/
    ```
 2. Open the folder and double-click `index.html`. It opens in your default browser.
 3. Tap the gift box three times.
@@ -96,11 +102,13 @@ No installation is needed.
 For the best results, use a current version of Chrome, Edge, Firefox or Safari.
  
 ## Customising the site
- 
-Everything is edited in `index.html`.
+There are three files to maintain a professional feel and easier to debug. They are named as follows: 
+- _index.html_
+- _script.js_
+- _styles.css_
  
 **Change the slideshow photos**
-Find the `SLIDES` list in the `<script>` section at the bottom of the file and add, remove or rename paths:
+Added images in the script.js file `SLIDES` list:
 ```js
 var SLIDES = [
   'images/slide-1.jpg',
@@ -113,9 +121,6 @@ var SECONDS_PER_SLIDE = 3;   // lower number = faster movement
 **Change the song and its title**
 Update the `src` of the `<audio id="song">` tag and the text inside `<span class="ptitle">`.
  
-**Change the name, message or footer**
-Edit the text in the `.name` heading, the `.note` paragraph and the `.foot` paragraph.
- 
 **Change the colours**
 The main red is the `--red` variable at the top of the CSS:
 ```css
@@ -127,17 +132,6 @@ Edit the Google Fonts `<link>` in the `<head>` and the `font-family` values in t
  
 **Change the number of gift clicks**
 In the script, edit the `scales` array and the `clicks < 3` check.
- 
-## Deploying with GitHub Pages
- 
-1. Make sure `index.html` is in the **root** of the repository, not inside another folder.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and the **/ (root)** folder, then click **Save**.
-5. Wait 1 to 2 minutes. The site is published at:
-   `https://<username>.github.io/<repository-name>/`
- 
-Every time you commit a change to `main`, the site updates automatically.
  
 ## Responsive design
  
@@ -154,24 +148,13 @@ Every time you commit a change to `main`, the site updates automatically.
 - The music player has labelled play/pause and volume controls.
 - Users who have "reduce motion" turned on in their system settings get fewer animations on the gift page.
  
-## Troubleshooting
- 
-| Problem | Likely cause and fix |
-|---|---|
-| **404 on GitHub Pages** | `index.html` is not in the root, or Pages is set to the `/docs` folder. Use **Settings → Pages → main / (root)**. |
-| **Images are missing** | File names or capital letters in the code don't match the uploaded files, or the names contain spaces or brackets. Use simple names like `fountain.jpg`. |
-| **No music** | The audio path is wrong, or the browser blocked autoplay. Press the play button in the top-right corner. |
-| **Slideshow shows grey blocks** | The paths in the `SLIDES` list don't match your image files. |
-| **Page loads slowly on phones** | Images or the song are too large. Compress photos (under about 1 MB each) and keep the MP3 small. |
-| **Changes don't appear after uploading** | Wait a minute for Pages to rebuild, then refresh with Ctrl+F5 (or clear the browser cache on mobile). |
- 
 ## Credits and notes
  
 - **Concept and content:** Mbali Dladla
 - **Recipient:** Pheello Modise 
 - **Design inspiration:** a Canva birthday collage, rebuilt as a working website
 - **Fonts:** Italiana, Pinyon Script, Reenie Beanie and Fredoka from [Google Fonts](https://fonts.google.com/), used under the SIL Open Font License
-- **Music:** the background song is the property of its artist and label. It is used here only for a private birthday gift. If you make the site public or share it widely, replace it with music you have the rights to use.
+- **Music:** the background song is the property of its artist and label. It is used here only for a private birthday gift. 
 - **Photos:** personal photos, used with permission. Please don't copy or reuse them.
  
 ---
